@@ -6,6 +6,10 @@
 A modern, responsive portfolio built with Next.js 15 to showcase my journey in AWS, Cloud, and DevOps. This project reflects my approach to building scalable, maintainable, and production ready applications while demonstrating modern frontend engineering practices.
 
 🌐 **Live Portfolio:** 
+https://mayurbhong.vercel.app
+
+<img width="1448" height="1086" alt="Image" src="https://github.com/user-attachments/assets/af6ac62e-df2b-4e2a-969d-0c9f3e603b75" />
+
 
 ---
 
@@ -72,14 +76,14 @@ Every section is carefully crafted to provide an engaging experience across desk
 
 ## 🎨 User Experience
 
-- 🌗 Dark and Light mode with system detection
-- 🎯 Sticky navigation with active section highlighting
-- ✨ Smooth scrolling
-- ⌨️ Hero typing animation
-- 🌐 Animated network graph background
-- 📱 Fully responsive desktop and mobile experience
-- 🚀 Scroll reveal animations
-- 📊 Live statistics section
+- Dark and Light mode with system detection
+- Sticky navigation with active section highlighting
+- Smooth scrolling
+- Hero typing animation
+- Animated network graph background
+- Fully responsive desktop and mobile experience
+- Scroll reveal animations
+- Live statistics section
 
 ---
 
@@ -143,13 +147,13 @@ Every section has its own dedicated mobile layout without affecting the desktop 
 
 # 🧩 Project Highlights
 
-- 📦 Single source content management using `data.ts`
-- 🧱 Reusable component architecture
-- 🎯 Performance focused animations
-- ♿ Accessibility friendly design
-- 📱 Mobile first user experience
-- ⚡ Optimized rendering with Next.js App Router
-- 🔄 Scalable code structure
+- Single source content management using `data.ts`
+- Reusable component architecture
+- Performance focused animations
+- Accessibility friendly design
+- Mobile first user experience
+- Optimized rendering with Next.js App Router
+- Scalable code structure
 
 
 ---
@@ -158,13 +162,13 @@ Every section has its own dedicated mobile layout without affecting the desktop 
 
 Building this portfolio involved solving several real world engineering problems.
 
-- 🎬 Creating premium animations without sacrificing performance
-- 📱 Designing completely different desktop and mobile layouts within a single codebase
-- 🧩 Maintaining reusable and modular components
-- 🔍 Implementing SEO using the Next.js App Router
-- 🎯 Building accurate active navigation during scrolling
-- 📦 Managing application content without hardcoding values
-- ⚡ Keeping the application scalable and maintainable
+- Creating premium animations without sacrificing performance
+- Designing completely different desktop and mobile layouts within a single codebase
+- Maintaining reusable and modular components
+- Implementing SEO using the Next.js App Router
+- Building accurate active navigation during scrolling
+- Managing application content without hardcoding values
+- Keeping the application scalable and maintainable
 
 ---
 
@@ -188,32 +192,18 @@ Building Nexops strengthened my understanding of modern frontend development whi
 
 This project improved my knowledge of:
 
-- 🚀 Next.js App Router
-- ⚡ Performance optimization
-- 🎨 Responsive UI engineering
-- 🧩 Component architecture
-- ☁️ Cloud focused portfolio design
-- 🔍 SEO best practices
-- 📱 Mobile first development
-- ♿ Accessibility
-- 🎬 Motion and interaction design
+- Next.js App Router
+- Performance optimization
+- Responsive UI engineering
+- Component architecture
+- Cloud focused portfolio design
+- SEO best practices
+- Mobile first development
+- Accessibility
+- Motion and interaction design
 
 ---
 
-
-
-
-# 🤝 Connect With Me
-
-💼 LinkedIn
-
-🐙 GitHub
-
-📧 Email
-
-🌐 Portfolio
-
----
 
 # ⭐ If you like this project
 
@@ -221,4 +211,4 @@ Give this repository a ⭐ and feel free to fork it.
 
 I always welcome feedback, suggestions, and collaboration opportunities.
 
----
+
