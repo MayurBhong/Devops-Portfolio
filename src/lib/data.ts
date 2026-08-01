@@ -219,6 +219,13 @@ export const certifications: Certification[] = [
     credentialUrl: "https://www.credly.com/badges/92d75a3f-71af-453b-a6f4-42794f37890e/public_url",
     logo: "/certs/aws-devops.svg",
   },
+    {
+    name: "AWS with DevOps Certification",
+    issuer: "Fusion Software Institute",
+    date: "2026",
+    credentialUrl: "https://drive.google.com/file/d/1MvPhyBTyCWZ5VyfoKwhO0QR5DlxwkKFF/view?usp=sharing",
+    logo: "/certs/aws-devops.svg",
+  },
   {
     name: "IBM Cloud Essentials",
     issuer: "Cognitive Class",
