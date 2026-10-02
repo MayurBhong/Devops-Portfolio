@@ -163,7 +163,7 @@ export const experience: ExperienceItem[] = [
   {
     role: "AWS DevOps Engineer",
     company: "Greateway Software Pvt. Ltd.",
-    period: "Mar 2026 - Present",
+    period: "Apr 2026 - Sep 2026",
     location: "Pune, India",
     points: [
       "Assisted in migrating 5 microservices from EC2 to a shared EKS cluster under mentor guidance.",
