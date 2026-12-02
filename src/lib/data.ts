@@ -161,9 +161,9 @@ export type ExperienceItem = {
 
 export const experience: ExperienceItem[] = [
   {
-    role: "AWS DevOps Engineer",
+    role: "DevOps Engineer Intern",
     company: "Greateway Software Pvt. Ltd.",
-    period: "Apr 2026 - Sep 2026",
+    period: "Jun 2026 - Nov 2026",
     location: "Pune, India",
     points: [
       "Assisted in migrating 5 microservices from EC2 to a shared EKS cluster under mentor guidance.",
